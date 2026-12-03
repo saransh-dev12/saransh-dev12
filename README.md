@@ -1,24 +1,48 @@
-<h1 align="center">Saransh Pandey</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Saransh%20Pandey&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-stack%20%26%20Backend%20Engineer&descSize=20&descAlignY=60" alt="Saransh Pandey, Full-stack and Backend Engineer" width="100%" />
 
 <p align="center">
-  <b>Full-stack and backend engineer</b> · Next.js · TypeScript · Node.js · PostgreSQL<br/>
-  Software Engineer Intern at Astaraz · B.Tech IT, KIIT University (CGPA 8.19)
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=Building+full-stack+products+end+to+end;APIs+that+are+safe+to+retry;Postgres+constraints+that+enforce+the+rules;Next.js+%2B+TypeScript+%2B+Node.js" alt="Typing animation" />
+</p>
+
+<p align="center">
+  <b>Software Engineer Intern at Astaraz</b> · B.Tech IT, KIIT University<br/>
+  Gurgaon, India
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/saransh2006"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:saransh.works2006@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://x.com/SaranshRoukin"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://github.com/saransh-dev12/saransh-dev12/raw/main/Resume_Saransh_Pandey.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2ea44f?style=for-the-badge" alt="Resume (PDF)" /></a>
+  <a href="https://github.com/saransh-dev12/saransh-dev12/raw/main/Resume_Saransh_Pandey.pdf"><img src="https://img.shields.io/badge/Resume-PDF-7C3AED?style=for-the-badge" alt="Resume (PDF)" /></a>
+</p>
+
+<p align="center">
+  <a href="https://roviel.vercel.app"><img src="https://img.shields.io/badge/Live-Roviel-22c55e?style=flat-square&logo=vercel&logoColor=white" alt="Roviel live" /></a>
+  <a href="https://monolith-navy.vercel.app"><img src="https://img.shields.io/badge/Live-Monolith-22c55e?style=flat-square&logo=vercel&logoColor=white" alt="Monolith live" /></a>
+  <img src="https://img.shields.io/badge/Lighthouse-100-0cce6b?style=flat-square&logo=lighthouse&logoColor=white" alt="Lighthouse 100" />
+  <img src="https://img.shields.io/badge/Playwright%20E2E-152%20%2B%2014-45ba4b?style=flat-square&logo=playwright&logoColor=white" alt="Playwright tests" />
 </p>
 
 ---
 
 ## About
 
-I build web products end to end, with most of my care going into the backend: data models that enforce their own rules, APIs that are safe to retry, and tests that prove it. I currently work on a production tarot and reader marketplace, and I ship my own projects to live URLs with CI behind them.
+I build web products end to end, with most of my care going into the backend: data models that enforce their own rules, APIs that are safe to retry, and tests that prove it. I work on a production tarot and reader marketplace, and I ship my own projects to live URLs with CI behind them.
 
-**Open to** software, full-stack and backend internships. Remote or on-site in India. Can start immediately.
+## GitHub at a glance
+
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=saransh-dev12"><img src="https://www.gitskins.com/api/section/stats?username=saransh-dev12&theme=github-dark&mode=dark" alt="GitHub stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=saransh-dev12&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub streak" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=saransh-dev12&theme=github-dark&mode=dark" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=saransh-dev12&theme=github-dark&mode=dark" alt="Contribution heatmap" />
+</p>
 
 ## Featured projects
 
@@ -38,10 +62,10 @@ I build web products end to end, with most of my care going into the backend: da
 
 ## Tech stack
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,react,nextjs,postgres,supabase,prisma,vite,tailwind&theme=dark" alt="Core stack" />
 </p>
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,html,css,git,github,githubactions,vercel,postman&theme=dark" alt="Languages and tools" />
 </p>
 
@@ -55,10 +79,12 @@ I build web products end to end, with most of my care going into the backend: da
 ## How I work
 
 - **Constraints live in the database.** CHECK constraints, Row Level Security and idempotency keys, not just application code.
-- **Money and other exact values** are integers, never floats.
+- **Exact values stay exact.** Money is integers, never floats.
 - **Every feature ships with proof:** unit, database and end-to-end tests, run in CI before release.
-- **Accessibility and performance** are measured, not assumed (Lighthouse and WCAG 2.2 AA checks).
+- **Accessibility and performance are measured,** not assumed (Lighthouse and WCAG 2.2 AA checks).
 
 ## Contact
 
 Email [saransh.works2006@gmail.com](mailto:saransh.works2006@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/saransh2006).
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt="" width="100%" />
