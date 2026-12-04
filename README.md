@@ -37,17 +37,6 @@
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
-<h2 align="center"><img src="assets/t-exp.svg" alt="Experience" width="520" /></h2>
-
-**Software Engineer Intern · Astaraz** &nbsp;·&nbsp; Aug 2026 – present &nbsp;·&nbsp; Tarot and reader marketplace
-
-- **Backend.** Built a private wellbeing journal and mood check-in API on PostgreSQL and Drizzle: 2 tables, 6 REST operations, 22 tests, 5 database CHECK constraints and per-user idempotency keys, so retries never duplicate and limits hold even if the app layer is bypassed.
-- **Privacy.** An owner-only permission no staff role holds, 404 instead of 403 on other people's ids, no-store responses, and account export and erasure covering both tables.
-- **Contracts and CI.** A 979-line OpenAPI document generated from typed Zod schemas; CI kept green in a codebase of 165 migrations.
-- **Frontend and SEO.** Rebuilt the public site (80+ commits, 530+ files) on Next.js App Router, TypeScript and CSS Modules under a strict CSP: 78 crawlable tarot card pages, 308 redirects, JSON-LD.
-
-<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
-
 <h2 align="center"><img src="assets/t-stack.svg" alt="Tech Stack" width="520" /></h2>
 
 <p align="center">
