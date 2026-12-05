@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="170" height="56" viewBox="0 0 170 56" role="img" aria-label="Email ↗">
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="56" viewBox="0 0 170 56" role="img" aria-label="Resume ↓">
 <rect x="2" y="2" width="166" height="52" fill="#060708" stroke="#D9DCE1" stroke-opacity="0.5"/>
 <rect x="2" y="2" width="166" height="52" fill="none" stroke="#D9DCE1" stroke-width="2" stroke-dasharray="40 396"><animate attributeName="stroke-dashoffset" from="0" to="-436" dur="5s" repeatCount="indefinite"/></rect>
 <path d="M2,14 V2 H14" fill="none" stroke="#38D39F" stroke-width="2.4"/><g transform="translate(170 56) rotate(180)"><path d="M2,14 V2 H14" fill="none" stroke="#38D39F" stroke-width="2.4"/></g>
-<text x="85" y="34" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="15" font-weight="700" letter-spacing="3" fill="#F5F6F8">EMAIL ↗</text>
+<text x="85" y="35" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="700" letter-spacing="3" fill="#F5F6F8">RESUME ↓</text>
 </svg>

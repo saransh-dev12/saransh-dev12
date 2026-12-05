@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="100" viewBox="0 0 600 100" role="img" aria-label="Selected Work">
+<defs>
+<radialGradient id="sheen" cx="0.15" cy="0" r="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9Z" fill="#D9DCE1"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9Z" fill="#38D39F"/></marker></defs>
+<text x="300" y="26" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="15" font-weight="400" letter-spacing="5" fill="#38D39F">02  /  05</text>
+<text x="300" y="68" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="36" font-weight="300" letter-spacing="10" fill="#F5F6F8">SELECTED WORK</text>
+<line x1="82.5" y1="86" x2="517.5" y2="86" stroke="#D9DCE1" stroke-width="1.2" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle r="3.5" cy="86" fill="#38D39F"><animate attributeName="cx" values="82.5;517.5;82.5" dur="6s" repeatCount="indefinite"/></circle>
+</svg>
