@@ -1,12 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Selected Work">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-label="Tech Stack">
 <defs>
 <radialGradient id="sheen" cx="0.15" cy="0" r="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
 <pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#FFFFFF" stroke-opacity="0.09"/></pattern>
 <pattern id="g2" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#FFFFFF" stroke-opacity="0.2"/></pattern>
 <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9Z" fill="#D9DCE1"/></marker>
 <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9Z" fill="#38D39F"/></marker></defs>
-<text x="600" y="28" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14" letter-spacing="5" fill="#38D39F">02  /  05</text>
-<text x="600" y="78" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="44" font-weight="300" letter-spacing="14" fill="#F5F6F8">SELECTED WORK</text>
-<line x1="320" y1="98" x2="880" y2="98" stroke="#D9DCE1" stroke-width="1.2" marker-start="url(#ar)" marker-end="url(#ar)"/>
-<circle r="3.5" cy="98" fill="#38D39F"><animate attributeName="cx" values="320;880;320" dur="6s" repeatCount="indefinite"/></circle>
+<text x="600" y="56" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="44" font-weight="300" letter-spacing="14" fill="#F5F6F8">TECH STACK</text>
+<line x1="380" y1="76" x2="820" y2="76" stroke="#D9DCE1" stroke-width="1.2" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle r="3.5" cy="76" fill="#38D39F"><animate attributeName="cx" values="380;820;380" dur="6s" repeatCount="indefinite"/></circle>
 </svg>
