@@ -48,7 +48,7 @@
 <h2 align="center"><img src="assets/v7/t-activity.svg" alt="GitHub Activity" width="520" /></h2>
 
 <p align="center">
-  <img src="assets/v7/activity.svg?v=2026-12-25" alt="GitHub activity over the last year: 501 contributions on 106 active days, shown as a heat grid" width="100%" />
+  <img src="assets/v7/activity.svg?v=2026-12-26" alt="GitHub activity over the last year: 502 contributions on 107 active days, shown as a heat grid" width="100%" />
 </p>
 
 <p align="center"><img src="assets/v7/divider.svg" alt="" width="100%" /></p>
