@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Rebuilds assets/v7/activity.svg (the "GitHub Activity" graphic in the profile
+// Rebuilds assets/v8/activity.svg (the "GitHub Activity" graphic in the profile
 // README) from the live contribution calendar, and keeps the README's image
 // URL and alt text in step with it.
 //
@@ -14,7 +14,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const SVG_PATH = path.join(ROOT, "assets/v7/activity.svg");
+const SVG_PATH = path.join(ROOT, "assets/v8/activity.svg");
 const README_PATH = path.join(ROOT, "README.md");
 const LOGIN = process.env.GH_LOGIN || "saransh-dev12";
 
@@ -79,13 +79,30 @@ function computeStats(weeks) {
 
 // ---- rendering --------------------------------------------------------------
 
-const FONT = `'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace`;
+const GLYPHS = JSON.parse(fs.readFileSync(path.join(ROOT, "scripts/glyphs.json"), "utf8"));
 const LEVELS = { NONE: 0, FIRST_QUARTILE: 1, SECOND_QUARTILE: 2, THIRD_QUARTILE: 3, FOURTH_QUARTILE: 4 };
-const FILLS = ["#1a1d22", "#17483a", "#1f7a5c", "#33b886", "#38D39F"];
-const X0 = 85.3;
-const Y0 = 168;
-const STEP = 19.5;
+const FILLS = ["#1d1b2a", "#14523a", "#1b8a5b", "#23b872", "#2be38b"];
+const CARDS = ["#d9ff3f", "#35d6ff", "#c4a3ff", "#ff7db8"];
+const INK = "#0b0a14";
+const DIM = "#a9a8bd";
+const X0 = 64;
+const Y0 = 270;
+const STEP = 20.4;
 const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
+
+// Text as outlines (see build-skin.py): an SVG shown as an image cannot load fonts.
+function text(set, string, x, y, size, fill) {
+  const { upm, glyphs } = GLYPHS[set];
+  const scale = size / upm;
+  let advance = 0;
+  let out = "";
+  for (const char of String(string)) {
+    const [width, d] = glyphs[char] ?? glyphs["0"];
+    if (d) out += `<path transform="translate(${num(x + advance)} ${y}) scale(${scale.toFixed(5)} ${(-scale).toFixed(5)})" d="${d}"/>`;
+    advance += width * scale;
+  }
+  return `<g fill="${fill}">${out}</g>`;
+}
 
 const num = (n) => String(Math.round(n * 10) / 10);
 
@@ -112,10 +129,11 @@ function renderSvg(calendar) {
   const stats = computeStats(weeks);
   const aria = `GitHub activity over the last year: ${stats.total} contributions on ${stats.active} active days, longest streak ${stats.longest} days, current streak ${stats.current} days`;
 
-  const card = (x, label, value) =>
-    `<rect x="${x}" y="28" width="258" height="84" fill="#0A0B0D" fill-opacity="0.8" stroke="#D9DCE1" stroke-opacity="0.7"/>` +
-    `<text x="${x + 14}" y="48" font-family="${FONT}" font-size="11" letter-spacing="2" fill="#38D39F">${label}</text>` +
-    `<text x="${x + 14}" y="97" font-family="${FONT}" font-size="46" font-weight="700" fill="#F5F6F8">${value}</text>`;
+  const card = (i, label, value) => {
+    const x = 28 + i * 289;
+    return `<rect x="${x}" y="28" width="277" height="170" rx="18" fill="${CARDS[i]}"/>` +
+      text("num", value, x + 22, 120, 76, INK) + text("mono", label, x + 22, 170, 18, INK);
+  };
 
   let cells = "";
   let pulse = 0;
@@ -124,39 +142,30 @@ function renderSvg(calendar) {
     for (const day of week.contributionDays) {
       const level = LEVELS[day.contributionLevel] ?? 0;
       const y = Y0 + day.weekday * STEP;
-      const opacity = level === 0 ? ` fill-opacity="0.55"` : "";
       const animation = level === 4
         ? `<animate attributeName="opacity" values="1;0.45;1" dur="${2 + (pulse % 3)}s" begin="-${pulse % 4}s" repeatCount="indefinite"/>`
         : "";
       if (level === 4) pulse += 1;
-      cells += `<rect x="${num(x)}" y="${num(y)}" width="14" height="14" fill="${FILLS[level]}"${opacity}>` +
+      cells += `<rect x="${num(x)}" y="${num(y)}" width="15" height="15" rx="3" fill="${FILLS[level]}">` +
         `<title>${day.date}: ${day.contributionCount}</title>${animation}</rect>`;
     }
   });
 
-  const labels = monthLabels(weeks)
-    .map((l) => `<text x="${num(l.x)}" y="156" font-family="${FONT}" font-size="10" fill="#7A808B">${l.text}</text>`)
-    .join("");
-
+  const labels = monthLabels(weeks).map((l) => text("mono", l.text, l.x, 250, 16, DIM)).join("");
   const legend =
-    `<text x="980" y="328" text-anchor="end" font-family="${FONT}" font-size="10" fill="#7A808B">LESS</text>` +
-    FILLS.map((fill, i) => `<rect x="${988 + i * 22}" y="318" width="14" height="14" fill="${fill}"/>`).join("") +
-    `<text x="1104" y="328" font-family="${FONT}" font-size="10" fill="#7A808B">MORE</text>`;
+    text("mono", "LESS", 905, 449, 16, DIM) +
+    FILLS.map((fill, i) => `<rect x="${978 + i * 22}" y="434" width="15" height="15" rx="3" fill="${fill}"/>`).join("") +
+    text("mono", "MORE", 1096, 449, 16, DIM);
 
   const svg =
-    `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-label="${aria}">\n` +
-    `<defs>\n` +
-    `<radialGradient id="sheen" cx="0.15" cy="0" r="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0"/></radialGradient>\n` +
-    `</defs>` +
-    `<rect width="1200" height="350" fill="#060708"/><rect width="1200" height="350" fill="url(#sheen)"/>` +
-    `<rect x="8" y="8" width="1184" height="334" fill="none" stroke="#D9DCE1" stroke-opacity="0.25"/>` +
-    card(51, "CONTRIBUTIONS", stats.total) +
-    card(331, "ACTIVE DAYS", stats.active) +
-    card(611, "LONGEST STREAK", `${stats.longest}d`) +
-    card(891, "CURRENT STREAK", `${stats.current}d`) +
+    `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="${aria}">\n` +
+    `<rect width="1200" height="480" rx="24" fill="${INK}"/>` +
+    card(0, "CONTRIBUTIONS", stats.total) +
+    card(1, "ACTIVE DAYS", stats.active) +
+    card(2, "LONGEST STREAK", `${stats.longest}d`) +
+    card(3, "CURRENT STREAK", `${stats.current}d`) +
     labels + cells + legend +
-    `<text x="40" y="328" font-family="${FONT}" font-size="11" fill="#7A808B">FIG. 3  contributions, last 12 months</text>\n` +
-    `</svg>\n`;
+    `\n</svg>\n`;
 
   return { svg, stats };
 }
@@ -179,8 +188,8 @@ fs.writeFileSync(SVG_PATH, svg);
 const stamp = new Date().toISOString().slice(0, 10);
 const readme = fs.readFileSync(README_PATH, "utf8");
 const updated = readme.replace(
-  /<img src="assets\/v7\/activity\.svg[^"]*" alt="[^"]*"/,
-  `<img src="assets/v7/activity.svg?v=${stamp}" alt="GitHub activity over the last year: ${stats.total} contributions on ${stats.active} active days, shown as a heat grid"`,
+  /<img src="assets\/v8\/activity\.svg[^"]*" alt="[^"]*"/,
+  `<img src="assets/v8/activity.svg?v=${stamp}" alt="GitHub activity over the last year: ${stats.total} contributions on ${stats.active} active days, shown as a heat grid"`,
 );
 if (updated === readme) console.warn("README activity image tag not found; README left unchanged.");
 else fs.writeFileSync(README_PATH, updated);
