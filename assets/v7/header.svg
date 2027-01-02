@@ -13,7 +13,7 @@
 
 <rect y="19" width="160" height="382" fill="url(#scan)"><animate attributeName="x" values="-160;1200" dur="9s" repeatCount="indefinite"/></rect>
 
-<text x="70" y="84" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" letter-spacing="4" fill="#38D39F">PORTFOLIO  /  2026</text>
+<text x="70" y="84" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" letter-spacing="4" fill="#38D39F">PORTFOLIO  /  2027</text>
 <line x1="70" y1="112" x2="600" y2="112" stroke="#D9DCE1" stroke-width="1.2" marker-start="url(#ar)" marker-end="url(#ar)"/>
 <rect x="150" y="102" width="330" height="20" fill="#0A0B0D"/>
 <text x="315" y="117" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" letter-spacing="2.5" fill="#D9DCE1">FULL-STACK · BACKEND</text>

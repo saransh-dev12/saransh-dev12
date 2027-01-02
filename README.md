@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://saransh-pandey.vercel.app"><img src="assets/v7/btn-portfolio.svg" alt="Portfolio" height="44" /></a>
   <a href="https://www.linkedin.com/in/saransh2006"><img src="assets/v7/btn-linkedin.svg" alt="LinkedIn" height="44" /></a>
   <a href="mailto:saransh.works2006@gmail.com"><img src="assets/v7/btn-email.svg" alt="Email" height="44" /></a>
   <a href="https://x.com/SaranshRoukin"><img src="assets/v7/btn-x.svg" alt="X" height="44" /></a>
@@ -16,7 +17,8 @@
 <p align="center">
   I build web products end to end, and put most of my care into the backend:<br/>
   data models that enforce their own rules, APIs that are safe to retry, and tests that prove it.<br/>
-  I work on a production tarot and reader marketplace, and I ship my own projects to live URLs with CI behind them.
+  I work on a production tarot and reader marketplace, and I ship my own projects to live URLs with CI behind them.<br/>
+  Lately that means a workflow engine that survives crashed workers and document answers that show their sources.
 </p>
 
 <p align="center"><img src="assets/v7/divider.svg" alt="" width="100%" /></p>
@@ -24,23 +26,25 @@
 <h2 align="center"><img src="assets/v7/t-work.svg" alt="Selected Work" width="520" /></h2>
 
 <p align="center">
-  <img src="assets/v7/card-astaraz.svg" alt="Sheet I: Astaraz, a tarot and reader marketplace. Wellbeing API with 22 tests, 5 CHECK constraints, 979-line OpenAPI contract, site rebuild of 80+ commits." width="32%" />
-  <a href="https://github.com/saransh-dev12/roviel"><img src="assets/v7/card-roviel.svg" alt="Sheet II: Roviel, a multi-currency finance tracker with 43 endpoints, integer money, atomic transfers, TOTP two-factor and 152 end-to-end checks." width="32%" /></a>
-  <a href="https://github.com/saransh-dev12/monolith"><img src="assets/v7/card-monolith.svg" alt="Sheet III: Monolith, an AI-drafted Kanban planner with 15 Row Level Security policies, an idempotent plan transaction and Lighthouse 100 on all four categories." width="32%" /></a>
+  <img src="assets/v7/card-astaraz.svg" alt="Sheet I: Astaraz, a tarot and reader marketplace. A retry-safe journal API, phone scroll frames from 35 to 18 ms, layout shift from 0.264 to 0, 30 merged pull requests." width="32%" />
+  <a href="https://github.com/saransh-dev12/durable-flow"><img src="assets/v7/card-durable-flow.svg" alt="Sheet II: durable-flow, a workflow engine on PostgreSQL that finishes a step after its worker is killed, with leases, fencing tokens and 151 tests." width="32%" /></a>
+  <a href="https://github.com/saransh-dev12/docsense"><img src="assets/v7/card-docsense.svg" alt="Sheet III: DocSense, answers from documents with their sources. 18 of 19 answerable questions correct and 6 of 6 unanswerable refused on synthetic data." width="32%" /></a>
 </p>
 
 <p align="center">
   <b>Astaraz</b> · production codebase, private &nbsp;│&nbsp;
-  <b>Roviel</b> · <a href="https://github.com/saransh-dev12/roviel">code</a> · <a href="https://roviel.vercel.app">live</a> &nbsp;│&nbsp;
-  <b>Monolith</b> · <a href="https://github.com/saransh-dev12/monolith">code</a> · <a href="https://monolith-navy.vercel.app">live</a>
+  <b>durable-flow</b> · <a href="https://github.com/saransh-dev12/durable-flow">code</a> · <a href="https://durable-flow-six.vercel.app">live</a> (demo-viewer / demo-viewer) &nbsp;│&nbsp;
+  <b>DocSense</b> · <a href="https://github.com/saransh-dev12/docsense">code</a> · <a href="https://docsense-sandy.vercel.app">live</a>
 </p>
+
+<p align="center">More projects, including Roviel and Monolith, are on <a href="https://saransh-pandey.vercel.app">my portfolio</a>.</p>
 
 <p align="center"><img src="assets/v7/divider.svg" alt="" width="100%" /></p>
 
 <h2 align="center"><img src="assets/v7/t-stack.svg" alt="Tech Stack" width="520" /></h2>
 
 <p align="center">
-  <img src="assets/v7/stack.svg" alt="Tech stack as a system diagram. Frontend: React, Next.js, CSS Modules, Tailwind CSS, Vite. Backend: Node.js, Express, REST, OpenAPI, Zod, JWT, Clerk. Data: PostgreSQL, Drizzle, Prisma, Supabase RLS. Languages: TypeScript, JavaScript, SQL, C++, HTML, CSS. Testing and delivery: Playwright, Vitest, pgTAP, GitHub Actions, Git, Postman, Vercel, Render, Neon." width="100%" />
+  <img src="assets/v7/stack.svg" alt="Tech stack as a system diagram. Frontend: React, Next.js, CSS Modules, Tailwind CSS, Vite. Backend: Node.js, Express, FastAPI, Django REST, REST, OpenAPI, Zod, JWT, Clerk. Data: PostgreSQL, pgvector, Drizzle, Prisma, Supabase RLS. Languages: TypeScript, Python, JavaScript, SQL, C++, HTML, CSS. AI and retrieval: RAG, vector search, Gemini API, tool calling, LLM evals, PyTorch, MLflow. Testing and delivery: Playwright, Vitest, pytest, pgTAP, GitHub Actions, Docker, Git, Postman, Vercel, Render, Neon." width="100%" />
 </p>
 
 <p align="center"><img src="assets/v7/divider.svg" alt="" width="100%" /></p>
@@ -56,6 +60,7 @@
 <h2 align="center"><img src="assets/v7/t-contact.svg" alt="Contact" width="520" /></h2>
 
 <p align="center">
+  <a href="https://saransh-pandey.vercel.app">Portfolio</a> &nbsp;·&nbsp;
   <a href="mailto:saransh.works2006@gmail.com">saransh.works2006@gmail.com</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/saransh2006">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://x.com/SaranshRoukin">X</a>
